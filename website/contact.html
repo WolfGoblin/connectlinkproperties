@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Connectlink Properties</title>
+  <meta name="description" content="Get in touch with Connectlink Properties in Harare. Call us, send an email, visit our office, or fill out our construction inquiry form.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="header">
+    <div class="container header__container">
+      <a href="index.html" class="header__logo-link">
+        <img src="../web-logo.png" alt="Connectlink Properties Logo" class="header__logo">
+      </a>
+      <nav class="nav">
+        <button class="nav-toggle" id="js-nav-toggle" aria-label="Toggle Menu">
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <ul class="nav__links" id="js-nav-links">
+          <li><a href="index.html" class="nav__link">Home</a></li>
+          <li><a href="about.html" class="nav__link">About Us</a></li>
+          <li><a href="services.html" class="nav__link">Services</a></li>
+          <li><a href="projects.html" class="nav__link">Projects</a></li>
+          <li><a href="news.html" class="nav__link">News</a></li>
+          <li><a href="careers.html" class="nav__link">Careers</a></li>
+          <li><a href="contact.html" class="nav__link nav__link--active">Contact Us</a></li>
+        </ul>
+      </nav>
+      <div class="header__cta">
+        <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero Banner -->
+  <section class="hero-banner" style="background-image: url('../Hero Slider/more home construction.jpg');">
+    <div class="hero-banner__overlay"></div>
+    <div class="container hero-banner__container">
+      <ul class="breadcrumbs">
+        <li class="breadcrumbs__item"><a href="index.html">Home</a></li>
+        <li class="breadcrumbs__item" style="color: var(--color-on-primary-container);">Contact Us</li>
+      </ul>
+      <h1 class="hero-banner__title" style="margin-top: var(--spacing-4);">Contact Us</h1>
+      <p class="hero-banner__subtitle">Get in Touch With Our Planning &amp; Engineering Team</p>
+    </div>
+  </section>
+
+  <!-- Contact Info Cards -->
+  <section class="section container reveal">
+    <div class="contact-grid">
+      <!-- Card 1 -->
+      <div class="contact-card">
+        <div class="contact-card__icon-wrapper">
+          <svg class="contact-card__icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+          </svg>
+        </div>
+        <h3 class="contact-card__title">Phone Lines</h3>
+        <p class="contact-card__text" style="font-weight: 600; font-size: 18px; color: var(--color-brand-primary);">
+          0773 368 558<br>
+          0718 047 602
+        </p>
+        <p class="contact-card__text" style="margin-top: var(--spacing-2); font-size: 14px;">Available Monday to Saturday (8am - 5pm)</p>
+      </div>
+      <!-- Card 2 -->
+      <div class="contact-card">
+        <div class="contact-card__icon-wrapper">
+          <svg class="contact-card__icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+          </svg>
+        </div>
+        <h3 class="contact-card__title">Email Address</h3>
+        <p class="contact-card__text" style="font-weight: 600; font-size: 18px; color: var(--color-brand-primary);">
+          info@connectlinkproperties.co.zw
+        </p>
+        <p class="contact-card__text" style="margin-top: var(--spacing-2); font-size: 14px;">We respond to all email inquiries within 24 hours.</p>
+      </div>
+      <!-- Card 3 -->
+      <div class="contact-card">
+        <div class="contact-card__icon-wrapper">
+          <svg class="contact-card__icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+          </svg>
+        </div>
+        <h3 class="contact-card__title">Head Office</h3>
+        <p class="contact-card__text" style="font-size: 15px; line-height: 1.5;">
+          38A Coronation Ave,<br>
+          Greendale, Harare,<br>
+          Zimbabwe
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Form + Map Section -->
+  <section class="section container split-section split-section--half reveal">
+    <!-- Contact Form -->
+    <div>
+      <span class="text-label-sm">Inquiry Form</span>
+      <h2 class="text-headline-lg" style="margin-block: var(--spacing-2) var(--spacing-6);">Send a Message</h2>
+      
+      <form class="form" id="js-contact-form" onsubmit="event.preventDefault(); alert('Thank you for contacting us! Our team will get back to you shortly.'); this.reset();">
+        <div class="form-group">
+          <label for="name" class="form-label">Full Name</label>
+          <input type="text" id="name" name="name" class="form-input" placeholder="Your full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email" class="form-label">Email Address</label>
+          <input type="email" id="email" name="email" class="form-input" placeholder="name@company.com" required>
+        </div>
+        <div class="form-group">
+          <label for="phone" class="form-label">Phone Number</label>
+          <input type="tel" id="phone" name="phone" class="form-input" placeholder="+263 77..." required>
+        </div>
+        <div class="form-group">
+          <label for="subject" class="form-label">Subject of Inquiry</label>
+          <select id="subject" name="subject" class="form-input" style="appearance: auto;" required>
+            <option value="" disabled selected>Select service department</option>
+            <option value="General Inquiry">General Inquiry</option>
+            <option value="Building Construction">Building Construction</option>
+            <option value="Project Management">Project Management</option>
+            <option value="Kitchens & Cabinets">Kitchens &amp; Cabinets</option>
+            <option value="Property Development">Property Development</option>
+            <option value="Other">Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="message" class="form-label">Message Details</label>
+          <textarea id="message" name="message" class="form-input form-input--textarea" placeholder="Detail your project dimensions, timeline, or requirements..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Project Request</button>
+      </form>
+    </div>
+
+    <!-- Embedded Google Map -->
+    <div style="height: 100%;">
+      <span class="text-label-sm">Map Location</span>
+      <h2 class="text-headline-lg" style="margin-block: var(--spacing-2) var(--spacing-6);">Visit Our Office</h2>
+      <div class="map-wrapper">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3798.1130635391206!2d31.11664427599507!3d-17.809930776785023!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1m3!2d31.119219199999998!3d-17.8099308!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5m2!1sen!2szw" 
+          class="map-iframe" 
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Connectlink Properties Office Location Map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Social Media Section -->
+  <section class="section container reveal">
+    <div class="socials-section">
+      <h3 class="socials-section__title">Follow Our Projects</h3>
+      <p class="text-body-md" style="color: var(--color-on-surface-variant); max-width: 600px; margin: 0 auto var(--spacing-8);">
+        We post ongoing site photos, construction tips, and new stand availability announcements regularly across our social channels.
+      </p>
+      
+      <div class="socials-section__grid">
+        <!-- Facebook -->
+        <a href="https://facebook.com/connectlinkpropertieszimbabwe" target="_blank" rel="noopener" class="socials-section__card">
+          <div class="socials-section__icon-wrapper">
+            <svg class="socials-section__icon" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-1 .5-2 2-2h2V0h-3c-3.27 0-6 2.46-6 6v2z"/></svg>
+          </div>
+          <span class="socials-section__handle">Facebook</span>
+          <span style="font-size: 14px; opacity: 0.6;">connectlinkpropertieszimbabwe</span>
+        </a>
+        
+        <!-- Instagram -->
+        <a href="https://instagram.com/connectlinkpropertieszim" target="_blank" rel="noopener" class="socials-section__card">
+          <div class="socials-section__icon-wrapper">
+            <svg class="socials-section__icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+          </div>
+          <span class="socials-section__handle">Instagram</span>
+          <span style="font-size: 14px; opacity: 0.6;">connectlinkpropertieszim</span>
+        </a>
+
+        <!-- Twitter / X -->
+        <a href="https://twitter.com/connectlinkpropertieszim" target="_blank" rel="noopener" class="socials-section__card">
+          <div class="socials-section__icon-wrapper">
+            <svg class="socials-section__icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </div>
+          <span class="socials-section__handle">Twitter / X</span>
+          <span style="font-size: 14px; opacity: 0.6;">connectlinkpropertieszim</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__col-brand">
+          <img src="../web-logo.png" alt="Connectlink Properties" class="footer__logo">
+          <p class="footer__tagline">From Concept to Creation – Let’s Build Together!</p>
+          <p style="font-size: 14px; opacity: 0.6; line-height: 1.5; margin-top: 10px;">
+            Connectlink Properties is a Zimbabwean real estate development company dedicated to quality services, customer satisfaction, and structural integrity.
+          </p>
+        </div>
+        <div>
+          <h4 class="footer__heading">Quick Links</h4>
+          <ul class="footer__links">
+            <li class="footer__link-item"><a href="index.html" class="footer__link">Home</a></li>
+            <li class="footer__link-item"><a href="about.html" class="footer__link">About Us</a></li>
+            <li class="footer__link-item"><a href="services.html" class="footer__link">Services</a></li>
+            <li class="footer__link-item"><a href="projects.html" class="footer__link">Projects</a></li>
+            <li class="footer__link-item"><a href="news.html" class="footer__link">News</a></li>
+            <li class="footer__link-item"><a href="careers.html" class="footer__link">Careers</a></li>
+            <li class="footer__link-item"><a href="contact.html" class="footer__link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Services</h4>
+          <ul class="footer__links">
+            <li class="footer__link-item"><a href="services.html#construction" class="footer__link">Building Construction</a></li>
+            <li class="footer__link-item"><a href="services.html#project-management" class="footer__link">Project Management</a></li>
+            <li class="footer__link-item"><a href="services.html#kitchens" class="footer__link">Kitchens &amp; Cabinets</a></li>
+            <li class="footer__link-item"><a href="services.html#tv-units" class="footer__link">TV Units &amp; Vanities</a></li>
+            <li class="footer__link-item"><a href="services.html#property-development" class="footer__link">Property Development</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__heading">Contact Info</h4>
+          <div class="footer__contact-info">
+            <div class="footer__contact-item">
+              <svg class="footer__contact-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              <span>38A Coronation Ave, Greendale, Harare, Zimbabwe</span>
+            </div>
+            <div class="footer__contact-item">
+              <svg class="footer__contact-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+              </svg>
+              <div>
+                <p>0773 368 558</p>
+                <p>0718 047 602</p>
+              </div>
+            </div>
+            <div class="footer__contact-item">
+              <svg class="footer__contact-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+              </svg>
+              <span>info@connectlinkproperties.co.zw</span>
+            </div>
+          </div>
+          <!-- Social Icons -->
+          <div class="footer__socials">
+            <a href="https://facebook.com/connectlinkpropertieszimbabwe" target="_blank" rel="noopener" class="footer__social-link" aria-label="Facebook">
+              <svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M9 8H7v3h2v9h4v-9h3.6l.4-3H13V6c0-1 .5-2 2-2h2V0h-3c-3.27 0-6 2.46-6 6v2z"/></svg>
+            </a>
+            <a href="https://instagram.com/connectlinkpropertieszim" target="_blank" rel="noopener" class="footer__social-link" aria-label="Instagram">
+              <svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>
+            </a>
+            <a href="https://twitter.com/connectlinkpropertieszim" target="_blank" rel="noopener" class="footer__social-link" aria-label="Twitter">
+              <svg class="footer__social-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Connectlink Properties. All Rights Reserved.</p>
+        <p><a href="http://connectlinkproperties.co.zw" target="_blank">connectlinkproperties.co.zw</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+    // 1. Mobile navigation panel toggle
+    const navToggle = document.getElementById('js-nav-toggle');
+    const navLinks = document.getElementById('js-nav-links');
+
+    if (navToggle && navLinks) {
+      navToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('nav__links--open');
+        navToggle.classList.toggle('nav-toggle--open');
+      });
+    }
+
+    // 2. Pre-fill Subject field based on URL search query (e.g. ?service=construction)
+    const urlParams = new URLSearchParams(window.location.search);
+    const serviceParam = urlParams.get('service');
+    const subjectDropdown = document.getElementById('subject');
+
+    if (subjectDropdown && serviceParam) {
+      if (serviceParam === 'construction') {
+        subjectDropdown.value = 'Building Construction';
+      } else if (serviceParam === 'management') {
+        subjectDropdown.value = 'Project Management';
+      } else if (serviceParam === 'kitchens') {
+        subjectDropdown.value = 'Kitchens & Cabinets';
+      } else if (serviceParam === 'tv-units') {
+        subjectDropdown.value = 'TV Units & Vanities';
+      } else if (serviceParam === 'property-development') {
+        subjectDropdown.value = 'Property Development';
+      }
+    }
+
+    // 3. Scroll reveal observer
+    const observerOptions = {
+      root: null,
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('reveal-visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, observerOptions);
+
+    revealElements.forEach(el => revealObserver.observe(el));
+  </script>
+</body>
+</html>
