@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Kitchens &amp; Built-In Cabinets | Connectlink Properties</title>
+  <meta name="description" content="Made-to-measure kitchens, built-in wardrobes, TV units and vanities, designed, built and installed by Connectlink Properties in Zimbabwe. Request a free quote on WhatsApp.">
+
+  <!-- Facebook / social sharing preview. og:image and og:url need the live site address once it is known. -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Custom Kitchens Made to Fit Your Home | Connectlink Properties">
+  <meta property="og:description" content="Islands, quartz tops, lit display cabinets and full fitted kitchens, designed, built and installed by our own team. Request a free quote on WhatsApp.">
+  <meta property="og:image" content="og-kitchens.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    .lp-header { position: sticky; top: 0; z-index: 50; background: rgba(255,255,255,0.96); backdrop-filter: blur(8px); box-shadow: 0 1px 0 #e5e7eb; }
+    .lp-header__inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+    .lp-header__logo { height: 44px; }
+    .lp-header__actions { display: flex; gap: 12px; align-items: center; }
+    .lp-phone { font-weight: 600; color: var(--color-brand-primary); display: inline-flex; gap: 8px; align-items: center; }
+    .lp-phone svg { width: 18px; height: 18px; }
+
+    .lp-hero { position: relative; min-height: 86vh; display: flex; align-items: center; color: #fff; overflow: hidden; }
+    .lp-hero__bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+    .lp-hero__shade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(0,0,40,0.82) 0%, rgba(0,0,60,0.5) 50%, rgba(0,0,0,0) 100%); }
+    .lp-hero__content { position: relative; max-width: 620px; padding-block: 80px; }
+    .lp-eyebrow { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; background: rgba(255,255,255,0.14); padding: 6px 14px; border-radius: 999px; margin-bottom: 20px; }
+    .lp-hero h1 { font-size: clamp(36px, 5.5vw, 60px); line-height: 1.08; font-weight: 700; margin-bottom: 20px; }
+    .lp-hero p { font-size: 18px; line-height: 1.6; opacity: 0.92; margin-bottom: 32px; }
+    .lp-ctas { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn-whatsapp { background: #25D366; color: #06331a; border: none; gap: 10px; }
+    .btn-whatsapp:hover { background: #1ebe5a; }
+    .btn-whatsapp svg { width: 20px; height: 20px; }
+    .lp-ticks { display: flex; gap: 24px; flex-wrap: wrap; margin-top: 32px; font-size: 15px; opacity: 0.9; }
+    .lp-ticks span::before { content: "\2713"; margin-right: 8px; color: #7ee2a8; font-weight: 700; }
+
+    .lp-section { padding-block: 88px; }
+    .lp-section--tint { background: var(--color-surface-container-low); }
+    .lp-heading { text-align: center; max-width: 640px; margin: 0 auto 48px; }
+    .lp-heading h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; margin-top: 8px; line-height: 1.15; }
+    .lp-heading p { color: var(--color-on-surface-variant); margin-top: 14px; line-height: 1.6; }
+
+    .lp-gallery { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: 14px; }
+    .lp-gallery figure { margin: 0; position: relative; overflow: hidden; border-radius: 10px; cursor: pointer; }
+    .lp-gallery figure.wide { grid-column: span 2; grid-row: span 2; }
+    .lp-gallery img { width: 100%; height: 100%; object-fit: cover; transition: transform 500ms ease; }
+    .lp-gallery figure:hover img { transform: scale(1.05); }
+    .lp-gallery figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(0,0,60,0.78); color: #fff; font-size: 12px; font-weight: 600; letter-spacing: 0.04em; padding: 4px 10px; border-radius: 999px; }
+
+    .lp-offer { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+    .lp-offer__card { background: #fff; border-radius: 12px; padding: 28px 24px; box-shadow: var(--shadow-card-border); }
+    .lp-offer__card svg { width: 36px; height: 36px; color: var(--color-brand-primary); margin-bottom: 16px; }
+    .lp-offer__card h3 { font-size: 18px; font-weight: 700; margin-bottom: 8px; }
+    .lp-offer__card p { color: var(--color-on-surface-variant); line-height: 1.55; font-size: 15px; }
+
+    .lp-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; counter-reset: step; }
+    .lp-step { text-align: center; padding: 0 12px; }
+    .lp-step::before { counter-increment: step; content: counter(step); display: inline-flex; align-items: center; justify-content: center; width: 52px; height: 52px; border-radius: 50%; background: var(--color-brand-primary); color: #fff; font-size: 20px; font-weight: 700; margin-bottom: 16px; }
+    .lp-step h3 { font-size: 19px; font-weight: 700; margin-bottom: 8px; }
+    .lp-step p { color: var(--color-on-surface-variant); line-height: 1.55; }
+
+    .lp-quote { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+    .lp-quote__intro h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; line-height: 1.15; margin: 8px 0 16px; }
+    .lp-quote__intro p { color: var(--color-on-surface-variant); line-height: 1.6; margin-bottom: 20px; }
+    .lp-quote__contact { display: grid; gap: 10px; font-weight: 600; }
+    .lp-quote__contact a { color: var(--color-brand-primary); }
+    .lp-form { background: #fff; border-radius: 14px; padding: 32px; box-shadow: 0 10px 40px rgba(0,0,60,0.10), var(--shadow-card-border); }
+    .lp-form .form-group { margin-bottom: 16px; }
+    .lp-form button { width: 100%; }
+    .lp-form__note { font-size: 13px; color: var(--color-on-surface-variant); text-align: center; margin-top: 12px; }
+
+    .lp-final { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-primary-container) 100%); color: #fff; text-align: center; padding-block: 80px; }
+    .lp-final h2 { font-size: clamp(28px, 3.6vw, 40px); font-weight: 700; margin-bottom: 12px; }
+    .lp-final p { opacity: 0.85; margin-bottom: 28px; }
+    .lp-final .lp-ctas { justify-content: center; }
+
+    .lp-footer { background: var(--color-tertiary); color: rgba(255,255,255,0.7); padding-block: 28px; font-size: 14px; }
+    .lp-footer__inner { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .lp-footer a { color: #fff; }
+
+    .lp-float { position: fixed; right: 18px; bottom: 18px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25D366; display: flex; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0,0,0,0.25); }
+    .lp-float svg { width: 30px; height: 30px; fill: #fff; }
+
+    @media (max-width: 992px) {
+      .lp-gallery { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+      .lp-offer { grid-template-columns: repeat(2, 1fr); }
+      .lp-quote { grid-template-columns: 1fr; gap: 32px; }
+    }
+    @media (max-width: 640px) {
+      .lp-header__phone-text { display: none; }
+      .lp-hero { min-height: auto; }
+      .lp-hero__shade { background: linear-gradient(180deg, rgba(0,0,40,0.75) 0%, rgba(0,0,40,0.9) 100%); }
+      .lp-ctas .btn { width: 100%; }
+      .lp-offer, .lp-steps { grid-template-columns: 1fr; }
+      .lp-gallery figure.wide { grid-column: span 2; grid-row: span 1; }
+      .lp-section { padding-block: 64px; }
+      .lp-form { padding: 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="lp-header">
+    <div class="container lp-header__inner">
+      <a href="index.html"><img src="web-logo.png" alt="Connectlink Properties" class="lp-header__logo"></a>
+      <div class="lp-header__actions">
+        <a href="tel:+263773368558" class="lp-phone">
+          <svg fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.94.725l.548 2.2a1 1 0 01-.321.988l-1.305.98a10.582 10.582 0 004.872 4.872l.98-1.305a1 1 0 01.988-.321l2.2.548a1 1 0 01.725.94V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span class="lp-header__phone-text">0773 368 558</span>
+        </a>
+        <a href="#quote" class="btn btn-primary">Get a Free Quote</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="lp-hero">
+    <img src="Hero Slider/kitchen-haig-park.jpg" alt="White handle-less kitchen with marble-look island and bar seating built by Connectlink" class="lp-hero__bg">
+    <div class="lp-hero__shade"></div>
+    <div class="container">
+      <div class="lp-hero__content">
+        <span class="lp-eyebrow">Custom Kitchens &amp; Cabinets</span>
+        <h1>A Kitchen Made to Fit Your Home</h1>
+        <p>We design, build and install made-to-measure kitchens, from islands and quartz worktops to lit glass display units. Send us your space and we'll come back with a design and a free, no-obligation quote.</p>
+        <div class="lp-ctas">
+          <a href="https://wa.me/263773368558?text=Hi%20Connectlink%2C%20I%27d%20like%20a%20free%20quote%20for%20a%20kitchen." class="btn btn-whatsapp js-wa" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Chat on WhatsApp
+          </a>
+          <a href="#quote" class="btn btn-ghost-light">Request a Free Quote</a>
+        </div>
+        <div class="lp-ticks">
+          <span>Free quote</span>
+          <span>Made to measure</span>
+          <span>Built in our own workshop</span>
+          <span>Installed by our team</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section class="lp-section">
+    <div class="container">
+      <div class="lp-heading">
+        <span class="text-label-sm">Recent Work</span>
+        <h2>Kitchens We've Built This Year</h2>
+        <p>Every kitchen is designed around the room, the family and the budget. Here are a few we finished recently.</p>
+      </div>
+      <div class="lp-gallery">
+        <figure class="wide js-lightbox-trigger" data-img-src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-1.jpg"><img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-1.jpg" alt="Dark gloss kitchen with fluted timber island and lit display tower" loading="lazy"><figcaption>Elizabeth</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-3.jpg"><img src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-3.jpg" alt="Tall units with open timber shelving" loading="lazy"><figcaption>Haig Park</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/timire-kitchen/timire-kitchen-1.jpg"><img src="../Projects/2026/timire-kitchen/timire-kitchen-1.jpg" alt="Greige kitchen with fluted island" loading="lazy"><figcaption>Timire</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-2.jpg"><img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-2.jpg" alt="Glass display cabinets with warm LED lighting" loading="lazy"><figcaption>Elizabeth</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/timire-kitchen/timire-kitchen-3.jpg"><img src="../Projects/2026/timire-kitchen/timire-kitchen-3.jpg" alt="Smoked glass display cabinet above open shelving" loading="lazy"><figcaption>Timire</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-2.jpg"><img src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-2.jpg" alt="Built-in gas and induction hob in island" loading="lazy"><figcaption>Haig Park</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-6.jpg"><img src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-6.jpg" alt="Matching TV wall unit in the lounge" loading="lazy"><figcaption>TV Unit</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-5.jpg"><img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-5.jpg" alt="Soft-close drawers" loading="lazy"><figcaption>Soft-Close Drawers</figcaption></figure>
+        <figure class="js-lightbox-trigger" data-img-src="../Projects/2026/timire-kitchen/timire-kitchen-4.jpg"><img src="../Projects/2026/timire-kitchen/timire-kitchen-4.jpg" alt="Sink corner with black mixer tap" loading="lazy"><figcaption>Timire</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- What we build -->
+  <section class="lp-section lp-section--tint">
+    <div class="container">
+      <div class="lp-heading">
+        <span class="text-label-sm">What We Build</span>
+        <h2>More Than Kitchens</h2>
+        <p>The same workshop and fitting team can do the rest of the house, so everything matches.</p>
+      </div>
+      <div class="lp-offer">
+        <div class="lp-offer__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 10h18M9 3v7M8 14h1M15 14h1"/></svg>
+          <h3>Fitted Kitchens</h3>
+          <p>Base and wall units, islands, breakfast bars, quartz or granite tops, sinks and hobs fitted.</p>
+        </div>
+        <div class="lp-offer__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="2" width="16" height="20" rx="1"/><path d="M12 2v20M10 11h0M14 11h0"/></svg>
+          <h3>Built-In Wardrobes</h3>
+          <p>Bedroom cupboards and walk-in closets with hanging space, shelves and drawers to suit you.</p>
+        </div>
+        <div class="lp-offer__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="4" width="20" height="12" rx="1"/><path d="M4 20h16M8 16v4M16 16v4"/></svg>
+          <h3>TV Wall Units</h3>
+          <p>Feature walls with storage, shelving and built-in strip lighting for the lounge.</p>
+        </div>
+        <div class="lp-offer__card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 12h16v3a4 4 0 01-4 4H8a4 4 0 01-4-4v-3zM12 12V5a2 2 0 014 0"/></svg>
+          <h3>Bathroom Vanities</h3>
+          <p>Vanity units with tops, basins and mirrors, made to fit the space you have.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How it works -->
+  <section class="lp-section">
+    <div class="container">
+      <div class="lp-heading">
+        <span class="text-label-sm">How It Works</span>
+        <h2>From Idea to Installed in Three Steps</h2>
+      </div>
+      <div class="lp-steps">
+        <div class="lp-step">
+          <h3>Tell us about your space</h3>
+          <p>Send photos, rough measurements and the look you like on WhatsApp, or ask us to come and measure.</p>
+        </div>
+        <div class="lp-step">
+          <h3>Get your design &amp; free quote</h3>
+          <p>We suggest a layout, finishes and worktops, and give you a clear price before anything is built.</p>
+        </div>
+        <div class="lp-step">
+          <h3>We build &amp; install</h3>
+          <p>Your units are made in our workshop, then our team installs them and leaves the room clean.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quote form -->
+  <section class="lp-section lp-section--tint" id="quote">
+    <div class="container lp-quote">
+      <div class="lp-quote__intro">
+        <span class="text-label-sm">Free Quote</span>
+        <h2>Get Your Free Quote</h2>
+        <p>Fill in a few details and press the button. Your message opens in WhatsApp, ready to send to our team, so you get a reply directly on your phone.</p>
+        <div class="lp-quote__contact">
+          <a href="tel:+263773368558">Call: 0773 368 558</a>
+          <a href="tel:+263718047602">Call: 0718 047 602</a>
+          <a href="mailto:info@connectlinkproperties.co.zw">info@connectlinkproperties.co.zw</a>
+          <span style="font-weight: 500; color: var(--color-on-surface-variant);">38A Coronation Ave, Greendale, Harare</span>
+        </div>
+      </div>
+      <form class="lp-form" id="js-quote-form">
+        <div class="form-group">
+          <label for="q-name" class="form-label">Your name</label>
+          <input type="text" id="q-name" class="form-input" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label for="q-area" class="form-label">Suburb / town</label>
+          <input type="text" id="q-area" class="form-input" placeholder="e.g. Borrowdale, Harare" required>
+        </div>
+        <div class="form-group">
+          <label for="q-type" class="form-label">What do you need?</label>
+          <select id="q-type" class="form-input" style="appearance: auto;" required>
+            <option value="New kitchen">New kitchen</option>
+            <option value="Kitchen makeover">Kitchen makeover / replacement</option>
+            <option value="Built-in wardrobes">Built-in wardrobes</option>
+            <option value="TV wall unit">TV wall unit</option>
+            <option value="Bathroom vanity">Bathroom vanity</option>
+            <option value="Several of these">Several of these</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="q-when" class="form-label">When would you like it done?</label>
+          <select id="q-when" class="form-input" style="appearance: auto;">
+            <option value="As soon as possible">As soon as possible</option>
+            <option value="In 1 to 3 months">In 1 to 3 months</option>
+            <option value="Later this year">Later this year</option>
+            <option value="Just getting ideas">Just getting ideas</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="q-notes" class="form-label">Anything else? (optional)</label>
+          <textarea id="q-notes" class="form-input form-input--textarea" placeholder="Room size, colours you like, appliances to fit..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0012.05 0z"/></svg>
+          Send on WhatsApp
+        </button>
+        <p class="lp-form__note">Opens WhatsApp with your details filled in. Nothing is sent until you press send.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="lp-final">
+    <div class="container">
+      <h2>Ready for a Kitchen You'll Love Cooking In?</h2>
+      <p>Message us today and we'll help you plan it.</p>
+      <div class="lp-ctas">
+        <a href="https://wa.me/263773368558?text=Hi%20Connectlink%2C%20I%27d%20like%20a%20free%20quote%20for%20a%20kitchen." class="btn btn-whatsapp" target="_blank" rel="noopener">Chat on WhatsApp</a>
+        <a href="tel:+263773368558" class="btn btn-ghost-light">Call 0773 368 558</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="lp-footer">
+    <div class="container lp-footer__inner">
+      <span>&copy; 2026 Connectlink Properties. From Concept to Creation.</span>
+      <span><a href="index.html">Visit our main website</a> &middot; <a href="projects.html">See all projects</a></span>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/263773368558?text=Hi%20Connectlink%2C%20I%27d%20like%20a%20free%20quote%20for%20a%20kitchen." class="lp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="js-lightbox">
+    <button class="lightbox__close" id="js-lightbox-close" aria-label="Close Lightbox">
+      <svg class="lightbox__close-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+    <div class="lightbox__content">
+      <img src="" alt="Kitchen photo" class="lightbox__image" id="js-lightbox-image">
+    </div>
+  </div>
+
+  <script>
+    // Quote form: build a WhatsApp message from the answers
+    const WA_NUMBER = '263773368558';
+    document.getElementById('js-quote-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const v = id => document.getElementById(id).value.trim();
+      const lines = [
+        'Hi Connectlink, I would like a free quote.',
+        'Name: ' + v('q-name'),
+        'Area: ' + v('q-area'),
+        'I need: ' + v('q-type'),
+        'Timing: ' + v('q-when')
+      ];
+      if (v('q-notes')) lines.push('Details: ' + v('q-notes'));
+      window.open('https://wa.me/' + WA_NUMBER + '?text=' + encodeURIComponent(lines.join('\n')), '_blank', 'noopener');
+    });
+
+    // Lightbox for the gallery
+    const lightbox = document.getElementById('js-lightbox');
+    const lightboxImage = document.getElementById('js-lightbox-image');
+    const closeLightbox = () => { lightbox.classList.remove('lightbox--active'); document.body.style.overflow = ''; };
+    document.querySelectorAll('.js-lightbox-trigger').forEach(t => t.addEventListener('click', () => {
+      lightboxImage.src = t.getAttribute('data-img-src');
+      lightbox.classList.add('lightbox--active');
+      document.body.style.overflow = 'hidden';
+    }));
+    document.getElementById('js-lightbox-close').addEventListener('click', closeLightbox);
+    lightbox.addEventListener('click', e => { if (e.target === lightbox) closeLightbox(); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
+  </script>
+</body>
+</html>

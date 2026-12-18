@@ -5,6 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Connectlink Properties | From Concept to Creation — Let's Build Together</title>
   <meta name="description" content="Connectlink Properties is a leading Zimbabwean real estate development and construction firm. Discover excellence in residential, commercial, and institutional projects.">
+  <!-- Social sharing preview (Facebook, WhatsApp). og:image needs the full live address once the site is published. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Connectlink Properties">
+  <meta property="og:title" content="Connectlink Properties | From Concept to Creation — Let&#x27;s Build Together">
+  <meta property="og:description" content="Connectlink Properties is a leading Zimbabwean real estate development and construction firm. Discover excellence in residential, commercial, and institutional projects.">
+  <meta property="og:image" content="og-site.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon.png">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -52,8 +63,22 @@
           </div>
         </div>
       </div>
-      <!-- Slide 2 -->
+      <!-- Slide 2: Kitchens -->
       <div class="slider__slide" data-index="1">
+        <img src="Hero Slider/kitchen-elizabeth.jpg" alt="Custom kitchen with lit glass display cabinets and fluted island by Connectlink" class="slider__image">
+        <div class="slider__overlay slider__overlay--light"></div>
+        <div class="slider__content">
+          <span class="slider__subtitle">Custom Kitchens &amp; Cabinets</span>
+          <h2 class="slider__title">Kitchens Made to Fit Your Home</h2>
+          <p class="slider__text">Designed, built and installed by our own cabinet makers, from islands and quartz tops to lit display units.</p>
+          <div class="slider__cta-wrapper">
+            <a href="kitchens.html" class="btn btn-primary">Get a Free Kitchen Quote</a>
+            <a href="projects.html#elizabeth-kitchen" class="btn btn-ghost-light">See Our Kitchens</a>
+          </div>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="slider__slide" data-index="2">
         <img src="Hero Slider/Home construction.jpg" alt="Home under construction" class="slider__image">
         <div class="slider__overlay"></div>
         <div class="slider__content">
@@ -64,8 +89,8 @@
           </div>
         </div>
       </div>
-      <!-- Slide 3 -->
-      <div class="slider__slide" data-index="2">
+      <!-- Slide 4 -->
+      <div class="slider__slide" data-index="3">
         <img src="Hero Slider/local_image_1000990406_492686c45a2958ec57ac5930b98e50c2.jpg" alt="Completed Property Development" class="slider__image">
         <div class="slider__overlay"></div>
         <div class="slider__content">
@@ -82,6 +107,7 @@
       <button class="slider__dot slider__dot--active" data-slide="0" aria-label="Go to slide 1"></button>
       <button class="slider__dot" data-slide="1" aria-label="Go to slide 2"></button>
       <button class="slider__dot" data-slide="2" aria-label="Go to slide 3"></button>
+      <button class="slider__dot" data-slide="3" aria-label="Go to slide 4"></button>
     </div>
   </section>
 
@@ -103,24 +129,52 @@
     </div>
   </section>
 
+  <!-- Kitchen Showcase Section -->
+  <section class="kitchen-showcase section reveal">
+    <div class="container kitchen-showcase__grid">
+      <div class="kitchen-showcase__text">
+        <span class="text-label-sm">Kitchens &amp; Cabinets</span>
+        <h2 class="text-headline-lg" style="margin-block: var(--spacing-4) var(--spacing-6);">The Heart of Your Home, Built Properly</h2>
+        <p class="text-body-lg" style="color: var(--color-on-surface); line-height: 1.6; margin-bottom: var(--spacing-4);">
+          Our workshop designs and builds made-to-measure kitchens, built-in wardrobes, TV units and bathroom vanities, then our team installs them in your home.
+        </p>
+        <ul class="kitchen-showcase__list">
+          <li>Islands, breakfast bars and quartz or granite worktops</li>
+          <li>Gloss, matt and timber finishes with soft-close drawers</li>
+          <li>Glass display cabinets with built-in LED lighting</li>
+          <li>Tall units for fridges, ovens and pantry storage</li>
+        </ul>
+        <div class="kitchen-showcase__ctas">
+          <a href="kitchens.html" class="btn btn-primary">Get a Free Kitchen Quote</a>
+          <a href="projects.html#elizabeth-kitchen" class="btn btn-secondary">See Recent Kitchens</a>
+        </div>
+      </div>
+      <div class="kitchen-showcase__gallery">
+        <a href="projects.html#haig-park-kitchen" class="kitchen-showcase__img kitchen-showcase__img--tall"><img src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-3.jpg" alt="Tall kitchen units with open timber shelving" loading="lazy"><span>Haig Park</span></a>
+        <a href="projects.html#elizabeth-kitchen" class="kitchen-showcase__img"><img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-2.jpg" alt="Lit glass display cabinets" loading="lazy"><span>Elizabeth</span></a>
+        <a href="projects.html#timire-kitchen" class="kitchen-showcase__img"><img src="../Projects/2026/timire-kitchen/timire-kitchen-3.jpg" alt="Smoked glass display cabinet above open shelving" loading="lazy"><span>Timire</span></a>
+      </div>
+    </div>
+  </section>
+
   <!-- Stats Counter Section -->
   <section class="stats-section section">
     <div class="container stats__grid" id="js-stats-grid">
       <div class="stats__item">
-        <span class="stats__number" data-target="10">0</span>
+        <span class="stats__number" data-target="10" data-suffix="+">0</span>
         <span class="stats__label">Years Experience</span>
       </div>
       <div class="stats__item">
-        <span class="stats__number" data-target="50">0</span>
+        <span class="stats__number" data-target="50" data-suffix="+">0</span>
         <span class="stats__label">Projects Completed</span>
       </div>
       <div class="stats__item">
-        <span class="stats__number" data-target="100">0</span>
+        <span class="stats__number" data-target="100" data-suffix="+">0</span>
         <span class="stats__label">Happy Clients</span>
       </div>
       <div class="stats__item">
-        <span class="stats__number" data-target="4">0</span>
-        <span class="stats__label">Key Locations</span>
+        <span class="stats__number" data-target="7" data-suffix="+">0</span>
+        <span class="stats__label">Towns &amp; Cities</span>
       </div>
     </div>
   </section>
@@ -136,6 +190,7 @@
     <div class="grid-3">
       <!-- Construction -->
       <div class="card">
+        <div class="card__image-container"><img src="../Projects/2026/rainham-e48/rainham-e48-3.jpg" alt="Roof trusses going up on a double-storey home" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -151,6 +206,7 @@
       
       <!-- Project Management -->
       <div class="card">
+        <div class="card__image-container"><img src="../Projects/2026/miton-park/miton-park-4.jpg" alt="Concrete footings cast on a managed renovation" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -169,6 +225,7 @@
 
       <!-- Kitchens & Cabinets -->
       <div class="card">
+        <div class="card__image-container"><img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-1.jpg" alt="Custom kitchen with fluted island" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -184,6 +241,7 @@
 
       <!-- TV Units & Vanities -->
       <div class="card">
+        <div class="card__image-container"><img src="../Projects/2026/haig-park-kitchen/haig-park-kitchen-6.jpg" alt="Built-in TV wall unit" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -199,6 +257,7 @@
 
       <!-- Property Development -->
       <div class="card">
+        <div class="card__image-container"><img src="../Projects/2026/mhondoro/mhondoro-1.jpg" alt="Completed housing units in Mhondoro" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -213,6 +272,7 @@
 
       <!-- Civil Works -->
       <div class="card">
+        <div class="card__image-container"><img src="Projects/Spitzkorp/WhatsApp Image 2026-03-09 at 12.24.26.jpg" alt="Grader working on a new road" class="card__image" loading="lazy"></div>
         <div class="card__content">
           <div class="value-card__icon-wrapper">
             <svg class="value-card__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
@@ -238,56 +298,82 @@
     </div>
 
     <div class="grid-4">
-      <!-- Rainham -->
       <div class="card">
         <div class="card__image-container">
-          <img src="Projects/Rainham/1000769336_f45130949f34287cea385acf3e833bd5-11_26_2025-8_23_23-PM.jpg" alt="Rainham Residential Project" class="card__image">
+          <img src="../Projects/2026/mhondoro/mhondoro-1.jpg" alt="Housing Units, Mhondoro" class="card__image" loading="lazy">
+          <span class="project-status project-status--done card__status">Completed</span>
+        </div>
+        <div class="card__content">
+          <span class="card__label">Mhondoro</span>
+          <h3 class="card__title">Housing Units</h3>
+          <p class="card__description">Single-storey homes built from the ground up and handed over complete.</p>
+          <a href="projects.html#mhondoro" class="card__cta">View Gallery &rarr;</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__image-container">
+          <img src="../Projects/2026/dendere/dendere-1.jpg" alt="Family Home, Dendere Estate" class="card__image" loading="lazy">
+          <span class="project-status project-status--wip card__status">In Progress</span>
+        </div>
+        <div class="card__content">
+          <span class="card__label">Dendere Estate</span>
+          <h3 class="card__title">Family Home</h3>
+          <p class="card__description">A modern home with a glazed entrance patio, now on final finishes.</p>
+          <a href="projects.html#dendere" class="card__cta">View Gallery &rarr;</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__image-container">
+          <img src="../Projects/2026/elizabeth-kitchen/elizabeth-kitchen-1.jpg" alt="Elizabeth Kitchen, Kitchens & Cabinets" class="card__image" loading="lazy">
+          <span class="project-status project-status--done card__status">Completed</span>
+        </div>
+        <div class="card__content">
+          <span class="card__label">Kitchens &amp; Cabinets</span>
+          <h3 class="card__title">Elizabeth Kitchen</h3>
+          <p class="card__description">High-gloss units, a fluted island and lit glass display cabinets.</p>
+          <a href="projects.html#elizabeth-kitchen" class="card__cta">View Gallery &rarr;</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card__image-container">
+          <img src="../Projects/2026/rainham-e48/rainham-e48-1.jpg" alt="Double-Storey Home, Rainham" class="card__image" loading="lazy">
+          <span class="project-status project-status--wip card__status">In Progress</span>
         </div>
         <div class="card__content">
           <span class="card__label">Rainham</span>
-          <h3 class="card__title">Residential Development</h3>
-          <p class="card__description">Strategic subdivision and complete building construction of high-quality homes.</p>
-          <a href="projects.html#rainham" class="card__cta">View Gallery &rarr;</a>
+          <h3 class="card__title">Double-Storey Home</h3>
+          <p class="card__description">Brickwork complete and roof trusses up, with plastering under way.</p>
+          <a href="projects.html#rainham-e48" class="card__cta">View Gallery &rarr;</a>
         </div>
       </div>
+    </div>
+  </section>
 
-      <!-- Chitungwiza -->
-      <div class="card">
-        <div class="card__image-container">
-          <img src="Projects/Chitungwiza/WhatsApp Image 2025-11-23 at 16.48.43.jpg" alt="Chitungwiza Building Construction" class="card__image">
-        </div>
-        <div class="card__content">
-          <span class="card__label">Chitungwiza</span>
-          <h3 class="card__title">Housing Units</h3>
-          <p class="card__description">High-density residential housing blocks featuring custom layout engineering.</p>
-          <a href="projects.html#chitungwiza" class="card__cta">View Gallery &rarr;</a>
-        </div>
+  <!-- Client Reviews Section
+       REPLACE BEFORE PUBLISHING: the three quotes below are placeholders.
+       Swap in real words from real clients (with their permission), their name and suburb, and the project. -->
+  <section class="section reviews-section reveal">
+    <div class="container">
+      <div style="text-align: center; max-width: 600px; margin: 0 auto var(--spacing-12);">
+        <span class="text-label-sm">Client Reviews</span>
+        <h2 class="text-headline-lg" style="margin-top: var(--spacing-2);">What Our Clients Say</h2>
       </div>
-
-      <!-- Spitzkorp -->
-      <div class="card">
-        <div class="card__image-container">
-          <img src="Projects/Spitzkorp/WhatsApp Image 2026-03-09 at 12.24.25.jpg" alt="Spitzkorp Construction Site" class="card__image">
-        </div>
-        <div class="card__content">
-          <span class="card__label">Spitzkorp</span>
-          <h3 class="card__title">Commercial Layout</h3>
-          <p class="card__description">Infrastructure engineering, surveying, and land clearing for a mixed-use stand scheme.</p>
-          <a href="projects.html#spitzkorp" class="card__cta">View Gallery &rarr;</a>
-        </div>
-      </div>
-
-      <!-- Kariba -->
-      <div class="card">
-        <div class="card__image-container">
-          <img src="Projects/Kariba/local_image_1000990406_492686c45a2958ec57ac5930b98e50c2.jpg" alt="Kariba Project" class="card__image">
-        </div>
-        <div class="card__content">
-          <span class="card__label">Kariba</span>
-          <h3 class="card__title">Institutional Development</h3>
-          <p class="card__description">Regional facility creation with highly robust custom masonry and concrete structural works.</p>
-          <a href="projects.html#kariba" class="card__cta">View Gallery &rarr;</a>
-        </div>
+      <div class="grid-3">
+        <figure class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-card__quote">[Placeholder] Replace with a real quote from a kitchen client, for example what they love about their new kitchen.</blockquote>
+          <figcaption class="review-card__author"><span class="review-card__avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4.42 0-8 2.24-8 5v1a2 2 0 002 2h12a2 2 0 002-2v-1c0-2.76-3.58-5-8-5z"/></svg></span><span class="review-card__who"><strong>[Client name]</strong><span>[Suburb] &middot; Kitchen</span></span></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-card__quote">[Placeholder] Replace with a real quote from a homeowner whose house you built, for example about quality or finishing on time.</blockquote>
+          <figcaption class="review-card__author"><span class="review-card__avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4.42 0-8 2.24-8 5v1a2 2 0 002 2h12a2 2 0 002-2v-1c0-2.76-3.58-5-8-5z"/></svg></span><span class="review-card__who"><strong>[Client name]</strong><span>[Town] &middot; New Home</span></span></figcaption>
+        </figure>
+        <figure class="review-card">
+          <div class="review-card__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+          <blockquote class="review-card__quote">[Placeholder] Replace with a real quote from a renovation or commercial client, for example about communication or value.</blockquote>
+          <figcaption class="review-card__author"><span class="review-card__avatar" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 12a5 5 0 100-10 5 5 0 000 10zm0 2c-4.42 0-8 2.24-8 5v1a2 2 0 002 2h12a2 2 0 002-2v-1c0-2.76-3.58-5-8-5z"/></svg></span><span class="review-card__who"><strong>[Client name]</strong><span>[Company or suburb] &middot; Renovation</span></span></figcaption>
+        </figure>
       </div>
     </div>
   </section>
@@ -450,7 +536,7 @@
         const timer = setInterval(() => {
           current += Math.ceil(target / 100) || 1;
           if (current >= target) {
-            stat.textContent = target + (target === 10 || target === 50 || target === 100 ? '+' : '');
+            stat.textContent = target + (stat.getAttribute('data-suffix') || '');
             clearInterval(timer);
           } else {
             stat.textContent = current;
@@ -492,5 +578,9 @@
 
     revealElements.forEach(el => revealObserver.observe(el));
   </script>
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/263773368558?text=Hi%20Connectlink%2C%20I%27d%20like%20to%20ask%20about%20a%20project." class="wa-float" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
 </body>
 </html>
